@@ -273,11 +273,12 @@ body {
 }
 
 /* Media Queries */
-@media screen and (max-height: 1000px) {
-  .six .hat {
+/* @media screen and (max-height: 1000px) {
+   .six .hat {
     left: 40%;
   }
 }
+
 
 @media screen and (max-height: 800px) {
   .six .hat {
@@ -294,6 +295,30 @@ body {
 @media screen and (max-height: 850px) and (max-width: 450px) {
   .six .hat {
     left: 32%;
+  }
+}
+*/
+@media screen and (max-width: 500px) {
+  .photo-wrap {
+    max-width: 85vw;
+  }
+
+  .photo-wrap .lydia-dp {
+    max-height: 45vh;
+  }
+
+  .photo-wrap .hat {
+    width:18%;
+  }
+}
+
+@media screen and (min-width: 501px) and (max-width: 1024px) {
+  .photo-wrap {
+    max-width: 75vw;
+  }
+
+  .photo-wrap .hat{
+    width: 18%;
   }
 }
 
@@ -319,7 +344,12 @@ body {
     font-size: 10rem;
   }
 
-  .six .hat {
+  /* .six .hat {
+    width: 50px;
+    top: -20px;
+  }
+  */
+  .photo-wrap .hat {
     width: 50px;
     top: -20px;
   }
