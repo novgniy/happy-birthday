@@ -134,8 +134,7 @@ body {
   max-width: min(85vw, 500px);
   max-height: 55vh;
   object-fit: contain;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
 }
 
 /*
