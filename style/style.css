@@ -152,8 +152,8 @@ body {
   position: absolute;
   width: clamp(45px, 9vw, 75px);
   height: auto;
-  top: 15%; 
-  left: calc(50% + 5px);
+  top: 20%; 
+  left: calc(50% + 0px);
   transform: translate(-50% , -100%);
   z-index: 5;
 }
@@ -317,8 +317,8 @@ body {
   
   .six .hat {
     width: 50px;
-    top: 10%;
-    left: calc(50% + 5px);
+    top: 12%;
+    left: calc(50% + 0px);
   }
 
   .wish-hbd {
