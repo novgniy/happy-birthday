@@ -116,6 +116,8 @@ body {
 .six {
   position: relative;
   width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
   text-align: center;
 }
 
@@ -129,9 +131,11 @@ body {
   display: block;
   width: auto;
   height:auto;
-  max-width: 100%;
+  max-width: min(85vw, 500px);
   max-height: 55vh;
   object-fit: contain;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /*
@@ -147,15 +151,11 @@ body {
 
 .six .hat {
   position: absolute;
-  /* width: 80px; */
   width: clamp(45px, 9vw, 75px);
   height: auto;
-  /* top: -35px; */
-  top: 0; 
-  /* left: 41.5%; */
-  left: 50%;
-  /* transform: scale(0.1); */
-  transform: translateX(-50% , -75%);
+  top: 18%; 
+  left: calc(50% - 15px);
+  transform: translateX(-50% , -100%);
   z-index: 5;
 }
 
