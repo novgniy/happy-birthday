@@ -152,9 +152,9 @@ body {
   position: absolute;
   width: clamp(45px, 9vw, 75px);
   height: auto;
-  top: 12%; 
+  top: 8%; 
   left: calc(50% + 10px);
-  transform: translateX(-50% , -100%);
+  transform: translate(-50% , -100%);
   z-index: 5;
 }
 
@@ -261,6 +261,7 @@ body {
 }
 
 /* Media Queries */
+/*
 @media screen and (max-height: 1000px) {
    .six .hat {
     left: 40%;
@@ -285,7 +286,8 @@ body {
     left: 32%;
   }
 }
-
+*/
+/* 手机端 */
 @media screen and (max-width: 500px) {
   .container {
     width: 90%;
@@ -308,9 +310,15 @@ body {
     font-size: 10rem;
   }
 
-  .six .hat {
+  /*.six .hat {
     width: 50px;
     top: -20px;
+  }*/
+  
+  .six .hat {
+    width: 50px;
+    top: 12%;
+    left: calc(50% + 10px);
   }
 
   .wish-hbd {
