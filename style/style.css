@@ -159,14 +159,14 @@ body {
  /* .six .hat {
   position: absolute;
   /* width: 80px; */
-  width: clamp(40px, 10vw, 80px);
+  /* width: clamp(40px, 10vw, 80px);
   height: auto;
   /* top: -35px; */
-  top: 0;
+  /* top: 0;
   /* left: 41.5%; */
-  left: 75%;
+  /* left: 75%;
   /* transform: scale(0.1); */
-  transform: translateX(-50%);
+  /* transform: translateX(-50%);
   z-index: 2;
 }*/
 
