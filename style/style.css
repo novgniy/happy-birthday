@@ -148,11 +148,12 @@ body {
   width: clamp(40px, 10vw, 80px);
   height: auto;
   /* top: -35px; */
-  top: -25px;
+  top: 0;
   /* left: 41.5%; */
   left: 50%;
   /* transform: scale(0.1); */
   transform: translateX(-50%);
+  z-index: 2;
 }
 
 .baloons img {
