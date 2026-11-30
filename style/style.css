@@ -121,6 +121,14 @@ body {
   text-align: center;
 }
 
++/* 帽子与照片共用同一个定位容器，避免随视口尺寸漂移 */
++.six .photo {
++  position: relative;
++  display: inline-block;
++  line-height: 0;
++}
++
+
 .six img {
   display: inline-block;
   max-width: 100%;
@@ -150,11 +158,11 @@ body {
 
 .six .hat {
   position: absolute;
-  width: clamp(45px, 9vw, 75px);
+ /* width: clamp(45px, 9vw, 75px); */
+  width: 18%;
   height: auto;
-  top: 23%; 
-  left: calc(50% + 0px);
-  transform: translate(-50% , -100%);
+  left: 38%;
+  bottom: 80%
   z-index: 5;
 }
 
@@ -315,11 +323,13 @@ body {
     top: -20px;
   }*/
   
+  /*
   .six .hat {
     width: 50px;
     top: 20%;
     left: calc(50% - 5px);
   }
+  */
 
   .wish-hbd {
     font-size: 2.2em;
