@@ -121,13 +121,13 @@ body {
   text-align: center;
 }
 
-+/* 帽子与照片共用同一个定位容器，避免随视口尺寸漂移 */
-+.six .photo {
-+  position: relative;
-+  display: inline-block;
-+  line-height: 0;
-+}
-+
+/* 帽子与照片共用同一个定位容器，避免随视口尺寸漂移 */
+.six .photo {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
 
 .six img {
   display: inline-block;
