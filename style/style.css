@@ -273,7 +273,7 @@ body {
 }
 
 /* Media Queries */
-/* @media screen and (max-height: 1000px) {
+@media screen and (max-height: 1000px) {
    .six .hat {
     left: 40%;
   }
@@ -297,7 +297,8 @@ body {
     left: 32%;
   }
 }
-*/
+  
+/*
 @media screen and (max-width: 500px) {
   .photo-wrap {
     max-width: 85vw;
@@ -321,6 +322,7 @@ body {
     width: 18%;
   }
 }
+*/
 
 @media screen and (max-width: 500px) {
   .container {
