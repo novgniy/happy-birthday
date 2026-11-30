@@ -154,7 +154,7 @@ body {
   width: clamp(45px, 9vw, 75px);
   height: auto;
   top: 18%; 
-  left: calc(50% - 15px);
+  left: 50%;
   transform: translateX(-50% , -100%);
   z-index: 5;
 }
